@@ -5,6 +5,5 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/your-usernam](https://www.linkedin.com/in/m-inshal-rabbani-8a6a212a6/))
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:inshalrazarabbani007@gmail.com)
 ![Open to collaborate](https://img.shields.io/badge/Open%20to-collaborate-22c55e?style=flat-square)
-[![Building ULTRON](https://img.shields.io/badge/Building-ULTRON-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/Inshal-Rabbani/ultron-ai-os)
 
 </div>
