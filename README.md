@@ -1,36 +1,31 @@
-![Inshal Raza Rabbani · Machine learning, vision and AI agents · NUTECH, Islamabad](profile.png)
+![Inshal Raza Rabbani · Computer vision, AI agents and applied ML · NUTECH Islamabad](profile.png)
 
-I’m Inshal, an AI student at NUTECH in Islamabad. I build desktop assistants that check the results of their actions. My research looks at which details make handwriting readable to a computer.
+I’m an AI student at NUTECH. I study how computers read handwriting and build voice assistants that check whether a task succeeded.
 
-[LinkedIn](https://www.linkedin.com/in/m-inshal-rabbani-8a6a212a6/) &nbsp; · &nbsp; [Email](mailto:inshalrazarabbani007@gmail.com) &nbsp; · &nbsp; [All repositories](https://github.com/Inshal-Rabbani?tab=repositories)
+<p align="center">
+  <a href="https://github.com/Inshal-Rabbani/HTR"><img width="49%" alt="Handwriting recognition. Top 32 PCA components gave 73.53% accuracy for Urdu, 67.21% for Arabic and 36.61% for Central Kurdish." src="research.png"></a>
+  <a href="https://github.com/Inshal-Rabbani/ultron-ai-os"><img width="49%" alt="ULTRON, a Windows voice assistant that plans tasks, checks permissions and verifies results." src="assistant.png"></a>
+</p>
 
-## Handwriting research
+**[Handwriting research](https://github.com/Inshal-Rabbani/HTR)** &nbsp; · &nbsp; [Paper](https://github.com/Inshal-Rabbani/HTR/blob/main/paper/HTR_Research_Paper_F24607109.pdf) · [Executed notebook](https://github.com/Inshal-Rabbani/HTR/blob/main/HTR_NonLatin_Experiments_v3_Executed.ipynb) · [Results](https://github.com/Inshal-Rabbani/HTR/tree/main/results)
 
-I led a five-person study of **23,992 handwritten characters** in Urdu, Arabic and Central Kurdish. We used principal component analysis (PCA) to rank visual patterns by how much they varied across the training images. Then we tested how well a classifier could identify letters reconstructed from each end of the ranking.
+I led a team of five studying **23,992 handwritten characters**. On Urdu, a classifier reached **73.53%** accuracy using the 32 highest-variance components and **2.26%** using the lowest 32. The ranking reversed when we used a 10% variance target for each group.
 
-| Urdu test images | Original | Top 32 components | Bottom 32 components |
-| :--- | ---: | ---: | ---: |
-| Mean accuracy | 77.52% | 73.53% | 2.26% |
+**[ULTRON](https://github.com/Inshal-Rabbani/ultron-ai-os)** &nbsp; · &nbsp; [Quick start](https://github.com/Inshal-Rabbani/ultron-ai-os#quick-start) · [Architecture](https://github.com/Inshal-Rabbani/ultron-ai-os#architecture) · [Permission checks](https://github.com/Inshal-Rabbani/ultron-ai-os/blob/main/SECURITY.md)
 
-The ranking reversed across all three datasets when both groups had to explain **10% of the variance**. In Urdu, that gave the classifier just 2 leading components but 821 trailing ones.
+Follow a spoken request through a Windows desktop assistant, from choosing a tool to checking its output. Built with Python and PySide6.
 
-[Read the paper](https://github.com/Inshal-Rabbani/HTR/blob/main/paper/HTR_Research_Paper_F24607109.pdf) &nbsp; · &nbsp; [Executed notebook](https://github.com/Inshal-Rabbani/HTR/blob/main/HTR_NonLatin_Experiments_v3_Executed.ipynb) &nbsp; · &nbsp; [Results and figures](https://github.com/Inshal-Rabbani/HTR/tree/main/results)
+### More projects
 
-## Selected projects
+| Project | What to explore |
+| :--- | :--- |
+| [Aeris](https://github.com/i-anasop/aeris) with [Anas](https://github.com/i-anasop) | Detecting motion from Wi-Fi signals with an ESP32 and a 1D convolutional network. |
+| [Mountain Car](https://github.com/i-rehanop/Mountain-Car) with [Rehan](https://github.com/i-rehanop) | How a reinforcement learning agent builds momentum to climb a hill. |
+| [Driving simulator](https://github.com/Inshal-Rabbani/Tesla-Autonomous-Driving-Simulator) | How virtual sensors and logic rules guide braking and lane changes in Pygame. |
+| [Zen Store](https://github.com/Inshal-Rabbani/ZenStoreAI) | A JavaScript storefront with a shopping assistant and browser-based checkout. |
 
-| Project | What to explore | Built with |
-| :--- | :--- | :--- |
-| [ULTRON](https://github.com/Inshal-Rabbani/ultron-ai-os) | Follow a voice command through planning, approval and a check of the result. | Python, PySide6 |
-| [Driving simulator](https://github.com/Inshal-Rabbani/Tesla-Autonomous-Driving-Simulator) | Turn on the sensors to see when the car brakes or changes lanes. | Pygame, logic rules |
-| [Zen Store](https://github.com/Inshal-Rabbani/ZenStoreAI) | Trace a shoe order from the catalogue to the browser’s local storage. | JavaScript, Chatbase |
+[Transport booking](https://github.com/Inshal-Rabbani/Transport-Management-System) · [Restaurant checkout](https://github.com/Inshal-Rabbani/Restaurant-Management-System) · [Wallet simulator](https://github.com/Inshal-Rabbani/crypto-wallet-simulator)
 
-### Team projects
+---
 
-- [Aeris](https://github.com/i-anasop/aeris) with [Anas](https://github.com/i-anasop) · Detecting movement from Wi-Fi signals using an ESP32 and a 1D convolutional network.
-- [Mountain Car](https://github.com/i-rehanop/Mountain-Car) with [Rehan](https://github.com/i-rehanop) · Exploring how a reinforcement learning agent builds momentum to climb a hill.
-
-### More builds
-
-[Java transport booking](https://github.com/Inshal-Rabbani/Transport-Management-System) &nbsp; · &nbsp; [C++ restaurant checkout](https://github.com/Inshal-Rabbani/Restaurant-Management-System) &nbsp; · &nbsp; [Python wallet simulator](https://github.com/Inshal-Rabbani/crypto-wallet-simulator)
-
-I’m open to collaborating on handwriting recognition, AI assistants and reinforcement learning.
+**Open to research and project collaborations** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/m-inshal-rabbani-8a6a212a6/) · [Email](mailto:inshalrazarabbani007@gmail.com)
